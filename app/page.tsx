@@ -1,4 +1,5 @@
 import { InfoSection } from '@/components/info-section'
+import { RepoLinks } from '@/components/repo-links'
 import { TileGrid } from '@/components/tile-grid'
 
 const navItems = [
@@ -54,10 +55,10 @@ export default function Page() {
         </InfoSection>
 
         <InfoSection id="where" title="where to see it">
-          <p>
-            The project lives across{' '}
-            <span className="font-semibold">multiple GitHub repositories</span>.
-          </p>
+          <div className="flex flex-col gap-6">
+            <p>The project lives across multiple GitHub repositories.</p>
+            <RepoLinks />
+          </div>
         </InfoSection>
 
         <InfoSection id="who" title="who made it">
