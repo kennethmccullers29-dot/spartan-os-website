@@ -66,9 +66,18 @@ export default function Page() {
         </InfoSection>
       </main>
 
-      <footer className="border-t border-border py-8 text-sm text-muted-foreground">
-        Spartan OS by Kenneth McCullers
-      </footer>
+<footer className="flex flex-col gap-2 border-t border-border py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+  <span>Spartan OS by Kenneth McCullers</span>
+  <a
+    href="https://github.com/kennethmccullers29-dot"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-primary underline-offset-4 hover:underline focus-visible:underline focus-visible:outline-none"
+  >
+    github.com/kennethmccullers29-dot
+    <span className="sr-only"> (opens in a new tab)</span>
+  </a>
+</footer>
     </div>
   )
 }
