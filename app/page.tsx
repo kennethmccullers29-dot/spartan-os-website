@@ -56,7 +56,7 @@ export default function Page() {
         <InfoSection id="where" title="where to see it">
           <p>
             The project lives across{' '}
-            <span className="font-semibold text-primary">multiple GitHub repositories</span>.
+            <span className="font-semibold">multiple GitHub repositories</span>.
           </p>
         </InfoSection>
 
