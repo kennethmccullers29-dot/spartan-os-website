@@ -1,4 +1,5 @@
 import { InfoSection } from '@/components/info-section'
+import { RepoLinks } from '@/components/repo-links'
 import { TileGrid } from '@/components/tile-grid'
 
 const navItems = [
@@ -35,6 +36,7 @@ export default function Page() {
             <h1 className="text-6xl font-light lowercase leading-none tracking-tight md:text-8xl">
               spartan os
             </h1>
+            <p className="text-lg font-normal text-primary">Now on GitHub</p>
             <p className="max-w-md text-xl font-light leading-relaxed text-muted-foreground text-pretty">
               A recreation of the Windows Phone UI for Android.
             </p>
@@ -54,10 +56,10 @@ export default function Page() {
         </InfoSection>
 
         <InfoSection id="where" title="where to see it">
-          <p>
-            The project lives across{' '}
-            <span className="font-semibold">multiple GitHub repositories</span>.
-          </p>
+          <div className="flex flex-col gap-6">
+            <p>The project lives across multiple GitHub repositories.</p>
+            <RepoLinks />
+          </div>
         </InfoSection>
 
         <InfoSection id="who" title="who made it">
@@ -65,9 +67,18 @@ export default function Page() {
         </InfoSection>
       </main>
 
-      <footer className="border-t border-border py-8 text-sm text-muted-foreground">
-        Spartan OS by Kenneth McCullers
-      </footer>
+<footer className="flex flex-col gap-2 border-t border-border py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+  <span>Spartan OS by Kenneth McCullers</span>
+  <a
+    href="https://github.com/kennethmccullers29-dot"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-primary underline-offset-4 hover:underline focus-visible:underline focus-visible:outline-none"
+  >
+    github.com/kennethmccullers29-dot
+    <span className="sr-only"> (opens in a new tab)</span>
+  </a>
+</footer>
     </div>
   )
 }
