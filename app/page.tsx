@@ -36,6 +36,7 @@ export default function Page() {
             <h1 className="text-6xl font-light lowercase leading-none tracking-tight md:text-8xl">
               spartan os
             </h1>
+            <p className="text-lg font-normal text-primary">Now on GitHub</p>
             <p className="max-w-md text-xl font-light leading-relaxed text-muted-foreground text-pretty">
               A recreation of the Windows Phone UI for Android.
             </p>
